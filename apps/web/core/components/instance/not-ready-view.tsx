@@ -3,7 +3,7 @@ import Link from "next/link";
 import { useTheme } from "next-themes";
 import { GOD_MODE_URL } from "@plane/constants";
 import { Button } from "@plane/propel/button";
-import { PlaneLockup } from "@plane/propel/icons";
+import { BrandLockup } from "@/components/branding/logo";
 // assets
 import PlaneBackgroundPatternDark from "@/app/assets/auth/background-pattern-dark.svg?url";
 import PlaneBackgroundPattern from "@/app/assets/auth/background-pattern.svg?url";
@@ -19,7 +19,7 @@ export function InstanceNotReady() {
         <div className="container h-[110px] flex-shrink-0 mx-auto px-5 lg:px-0 flex items-center justify-between gap-5 z-50">
           <div className="flex items-center gap-x-2 py-10">
             <Link href={`/`}>
-              <PlaneLockup className="h-7 w-auto text-custom-text-100" />
+              <BrandLockup className="h-7 w-auto" />
             </Link>
           </div>
         </div>
