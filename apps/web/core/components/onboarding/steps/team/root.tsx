@@ -360,7 +360,7 @@ export const InviteTeamStep = observer(function InviteTeamStep(props: Props) {
     >
       <CommonOnboardingHeader
         title="Invite your teammates"
-        description="Work in plane happens best with your team. Invite them now to use Plane to its potential."
+        description="Work in Waterproof Hub happens best with your team. Invite them now to use Waterproof Hub to its full potential."
       />
       <div className="w-full text-sm py-4">
         <div className="group relative grid grid-cols-10 gap-4 mx-8 py-2">

@@ -34,7 +34,7 @@ export const BasePaidPlanCard = observer(function BasePaidPlanCard(props: TBaseP
   const [selectedPlan, setSelectedPlan] = useState<TBillingFrequency>("month");
   const basePlan = getBaseSubscriptionName(planVariant);
   const upgradeCardVariantStyle = getUpgradeCardVariantStyle(planVariant);
-  // Plane details
+  // Waterproof Hub details
   const planeName = getSubscriptionName(planVariant);
 
   return (
@@ -66,7 +66,7 @@ export const BasePaidPlanCard = observer(function BasePaidPlanCard(props: TBaseP
           {prices.map((price: TSubscriptionPrice) => (
             <Tab.Panel key={price.key}>
               <div className="pt-6 text-center">
-                <div className="text-xl font-medium">Plane {planeName}</div>
+                <div className="text-xl font-medium">Waterproof Hub {planeName}</div>
                 {renderActionButton(price)}
               </div>
               <div className="px-2 pt-6 pb-2">

@@ -352,7 +352,7 @@ export function InviteMembers(props: Props) {
           <div className="text-center space-y-1 py-4 mx-auto w-4/5">
             <h3 className="text-3xl font-bold text-custom-text-100">Invite your teammates</h3>
             <p className="font-medium text-custom-text-400">
-              Work in plane happens best with your team. Invite them now to use Plane to its potential.
+              Work in Waterproof Hub happens best with your team. Invite them now to use Waterproof Hub to its full potential.
             </p>
           </div>
           <form
